@@ -12,6 +12,9 @@
 **Masanao:** Alternative parameter estimation techniques and feedback on other aspects of the statistical model 
 
 **Lloyd:** Package vignette 
+
 **Iris:** Heatmaps 
+
 **Tina:** Diagnostic plots 
+
 **Anahita:** Project management
