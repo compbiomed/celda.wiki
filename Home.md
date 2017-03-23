@@ -1,6 +1,7 @@
 # Welcome to the celda wiki!
 
 This is a centralized resource for running and contributing to the celda package.
+Information on team members and who-does-what can be found [here](https://github.com/definitelysean/celda/wiki/Original-Team-Members-&-Division-of-Labor-For-Development)
 
 
 
