@@ -17,3 +17,8 @@ Specifically, for the cell-gene clustering model:
 
 
 ## Object Design for Output
+
+Ideally, what we should get back should contain a **list** of **mcmclist** of mcmc objects. Each **list** item is an **mcmclist** for one of the models that was run (e.g. k=4, l=10 versus k=5, l=10), where the **mcmc** objects in the **mcmc** contain information on the Gibbs sampling for that chain in that model (_phew!_). It should also contain information on the parameters used to run celda, as well as additional information on model performance (the complete log likelihood, etc).
+
+There's a couple gotchas to note off the bat that will make designing a well-behaving data structure annoying:
+* **Different models have different outputs**. The gene, cell, and gene*cell clustering models all behave differently, with the last one returning information on clustering in **gene and cell** space. I'm not 100% on the best way for the output to be structured given that.
