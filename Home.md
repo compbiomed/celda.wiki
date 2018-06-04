@@ -9,6 +9,7 @@ Information on team members and who-does-what can be found [here](https://github
 
 
 ## References & Resources
+* [Key terms defined](https://github.com/compbiomed/celda/wiki/Model-Terminology)
 ### Development
 * Annotation of functions from package: [See Google Sheets](https://docs.google.com/spreadsheets/d/1xFb3EYe0DkJ7yp5IuZ37kk8zHaSdOruZkcqHn-zzehs/edit#gid=1561850037)
 * [Data structure for _celda_ output](https://github.com/definitelysean/celda/wiki/Output-Data-Structure)
